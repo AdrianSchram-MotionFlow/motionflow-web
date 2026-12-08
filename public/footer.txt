@@ -1,6 +1,6 @@
 <footer id="kontakt" class="bg-brand-dark text-brand-bg py-20 px-4 mt-20">
     <div class="max-w-6xl mx-auto text-center relative z-10">
-        <h2 class="text-4xl md:text-6xl font-bold mb-8 text-brand-bg">Spojte se s námi a společně vytvoříme <span class="font-script text-brand-primary font-bold drop-shadow-md">Masterpiece!</span></h2>
+        <h2 class="text-4xl md:text-6xl font-bold mb-8 text-brand-bg">Spojte se se mnou a společně vytvoříme <span class="font-script text-brand-primary font-bold drop-shadow-md">Masterpiece!</span></h2>
 
         <!-- Nové B2B CTA Tlačítko -->
         <div class="mb-16">
@@ -16,7 +16,7 @@
                 </div>
                 <div class="text-center xl:text-left">
                     <h3 class="text-2xl font-bold mb-1 text-brand-dark">Adrian Schram</h3>
-                    <p class="text-[10px] md:text-xs font-black uppercase tracking-widest text-brand-dark bg-brand-primary/30 inline-block px-3 py-1 rounded-full mb-4">Video Producent & Zakladatel</p>
+                    <p class="text-[10px] md:text-xs font-black uppercase tracking-widest text-brand-dark bg-brand-primary/30 inline-block px-3 py-1 rounded-full mb-4">Video producent</p>
                     <div class="flex flex-col gap-2 text-md text-brand-dark/80">
                         <a href="tel:+420776898960" class="hover:text-brand-primary transition font-semibold">📞 +420 776 898 960</a>
                         <a href="mailto:adrian@motionflow.cz" class="hover:text-brand-primary transition">✉️ adrian@motionflow.cz</a>
